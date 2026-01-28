@@ -1,6 +1,6 @@
 # AI-Based CLI Interface: A Next-Generation Application User Experience Paradigm
 
-**Author**: Ryou seung geun
+**Author**: TechieQuokka
 
 ## Abstract
 
